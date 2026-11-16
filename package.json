@@ -15,7 +15,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "test:e2e:real-api": "cross-env VITE_API_MODE=real VITE_API_BASE_URL=https://api.parktrack.live playwright test --config=playwright.real-api.config.ts",
+    "test:e2e:real-api": "cross-env VITE_API_MODE=real VITE_API_BASE_URL=https://api.parktrack.app playwright test --config=playwright.real-api.config.ts",
     "prepare": "husky"
   },
   "lint-staged": {

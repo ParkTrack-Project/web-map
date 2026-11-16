@@ -5,7 +5,7 @@ Tick each step that PASSES on the device. Note failures with screenshot/log refe
 
 ## Pre-test setup
 
-- Build deployed to staging.parktrack.live OR Vercel/Netlify preview URL with `VITE_API_MODE=mock`
+- Build deployed to staging.parktrack.app OR Vercel/Netlify preview URL with `VITE_API_MODE=mock`
 - Build deployed second time with `VITE_API_MODE=real` for INTEG-04 verification (after Никита confirms endpoint availability)
 
 ## Flows (10 steps)
@@ -25,7 +25,7 @@ Tick each step that PASSES on the device. Note failures with screenshot/log refe
 
 ## D-38 VK / TG in-app browser specific
 
-11. Открыть VK → отправить себе ссылку `https://staging.parktrack.live/map?sel=42` → tap → in-app browser открыл карту → flows 1-9 пройти
+11. Открыть VK → отправить себе ссылку `https://staging.parktrack.app/map?sel=42` → tap → in-app browser открыл карту → flows 1-9 пройти
 12. То же для Telegram
 
 Pitfall 7: in-app browsers могут блокировать `yandexnavi://` → 2.5s fallback на web Я.Карты ДОЛЖЕН сработать. Document «known limitation» if hot critical bug found (escalate to v1.x hot-fix).

@@ -12,7 +12,7 @@ COPY . .
 ARG VITE_API_BASE_URL
 ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
 
-# Yandex Maps API key (referer-restricted на parktrack.live + localhost)
+# Yandex Maps API key (referer-restricted на parktrack.app + localhost)
 ARG VITE_YMAP_KEY
 ENV VITE_YMAP_KEY=$VITE_YMAP_KEY
 

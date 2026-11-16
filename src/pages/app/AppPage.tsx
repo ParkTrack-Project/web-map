@@ -58,7 +58,7 @@ export function AppPage() {
           />
           <StoreLink
             description="Откройте веб-приложение в Safari и добавьте на экран «Домой»"
-            href="https://m.parktrack.live"
+            href="https://m.parktrack.app"
             icon={Apple}
             title="Открыть PWA — iOS"
           />

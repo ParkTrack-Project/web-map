@@ -7,7 +7,7 @@ export interface MockAuthUser {
 export function generateMockAuthUser(overrides: Partial<MockAuthUser> = {}): MockAuthUser {
   return {
     user_id: 1,
-    email: 'demo@parktrack.live',
+    email: 'demo@parktrack.app',
     full_name: 'ParkTrack Demo',
     ...overrides,
   };

@@ -6,28 +6,28 @@ describe('EnvSchema', () => {
   it('parses a well-formed env object', () => {
     const result = EnvSchema.parse({
       VITE_YMAP_KEY: 'test-key-123',
-      VITE_API_BASE_URL: 'https://api.parktrack.live',
+      VITE_API_BASE_URL: 'https://api.parktrack.app',
     });
 
     expect(result.VITE_YMAP_KEY).toBe('test-key-123');
-    expect(result.VITE_API_BASE_URL).toBe('https://api.parktrack.live');
+    expect(result.VITE_API_BASE_URL).toBe('https://api.parktrack.app');
   });
 
   it('throws ZodError when VITE_YMAP_KEY is empty', () => {
     expect(() =>
       EnvSchema.parse({
         VITE_YMAP_KEY: '',
-        VITE_API_BASE_URL: 'https://api.parktrack.live',
+        VITE_API_BASE_URL: 'https://api.parktrack.app',
       }),
     ).toThrow(ZodError);
   });
 
-  it("defaults VITE_API_BASE_URL to 'https://api.parktrack.live' when undefined", () => {
+  it("defaults VITE_API_BASE_URL to 'https://api.parktrack.app' when undefined", () => {
     const result = EnvSchema.parse({
       VITE_YMAP_KEY: 'x',
     });
 
-    expect(result.VITE_API_BASE_URL).toBe('https://api.parktrack.live');
+    expect(result.VITE_API_BASE_URL).toBe('https://api.parktrack.app');
   });
 
   it('defaults route geometry to the OSRM demo endpoint', () => {

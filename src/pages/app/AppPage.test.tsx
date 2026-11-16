@@ -16,7 +16,7 @@ describe('AppPage', () => {
     );
     expect(screen.getByRole('link', { name: /открыть pwa/i })).toHaveAttribute(
       'href',
-      'https://m.parktrack.live',
+      'https://m.parktrack.app',
     );
   });
 });

@@ -69,7 +69,7 @@ describe('SharedAuthAdapter (D-08/D-09)', () => {
   it('shared-adapter source contains localhost guard with console.warn', () => {
     expect(sharedAdapterSource).toMatch(/localhost/);
     expect(sharedAdapterSource).toMatch(/console\.warn/);
-    // Verify guard mentions the parktrack.live limitation context
+    // Verify guard mentions the parktrack.app limitation context
     expect(sharedAdapterSource).toMatch(/parktrack\.live/);
   });
 });
