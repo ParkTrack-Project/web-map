@@ -7,7 +7,7 @@ import { visualizer } from 'rollup-plugin-visualizer';
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
-  const API_BASE_URL = env.VITE_API_BASE_URL || 'https://api.parktrack.live';
+  const API_BASE_URL = env.VITE_API_BASE_URL || 'https://api.parktrack.app';
   // Phase 5 D-22 (NFR-05): включает rollup-plugin-visualizer treemap по флагу
   // BUILD_ANALYZE=1 (см. npm run build:analyze). Default off — не замедляет CI.
   const ANALYZE = env.BUILD_ANALYZE === '1';

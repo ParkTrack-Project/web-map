@@ -2,12 +2,12 @@ import { z } from 'zod';
 
 const EnvSchema = z.object({
   VITE_YMAP_KEY: z.string().min(1, 'VITE_YMAP_KEY is required'),
-  VITE_API_BASE_URL: z.string().url().default('https://api.parktrack.live'),
+  VITE_API_BASE_URL: z.string().url().default('https://api.parktrack.app'),
   VITE_ROUTING_GEOMETRY_BASE_URL: z.string().url().default('https://router.project-osrm.org'),
   // 'mock' (default в DEV/test) → MSW handlers; 'real' → реальный API.
   VITE_API_MODE: z.enum(['mock', 'real']).default('mock'),
   VITE_AUTH_MODE: z.enum(['mock', 'shared']).default('mock'),
-  VITE_SHARED_SHELL_URL: z.string().url().default('https://parktrack.live'),
+  VITE_SHARED_SHELL_URL: z.string().url().default('https://parktrack.app'),
 });
 
 export const env = EnvSchema.parse({

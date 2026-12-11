@@ -17,7 +17,7 @@ export function generateMockUserProfile(): MockUserProfile {
   return {
     user: {
       user_id: 1,
-      email: 'test@parktrack.live',
+      email: 'test@parktrack.app',
       full_name: 'Тестовый пользователь',
       phone: null,
       global_roles: ['user'],

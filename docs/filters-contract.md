@@ -40,7 +40,7 @@ UI хранит **видимые** типы (например `['street', 'yard'
 
 ## Phase 5 интеграция (Никита, real API)
 
-Перед свитчем `VITE_API_BASE_URL=https://api.parktrack.live`:
+Перед свитчем `VITE_API_BASE_URL=https://api.parktrack.app`:
 
 1. Прогнать каждый из 7 фильтров вручную → проверить, что response-size меняется
 2. Если для какого-то параметра API вернёт 400/422 — пометить «client-only» в этой таблице, удалить из buildServerQuery, оставить в applyClientFilters
@@ -99,4 +99,4 @@ Smoke artifacts log: `phase-05-uat/real-api-smoke.log` should record:
 - Shape diff vs our `Zone` / `RouteCandidate` / `Route` interface (if applicable)
 - Date and `git rev-parse --short HEAD` of web-map at smoke time
 
-Cross-link: Plan 05-03 only sets up the protocol; Plan 05-05 UAT actually runs `npm run test:e2e:real-api` against the live `api.parktrack.live` and fills in the table above.
+Cross-link: Plan 05-03 only sets up the protocol; Plan 05-05 UAT actually runs `npm run test:e2e:real-api` against the live `api.parktrack.app` and fills in the table above.

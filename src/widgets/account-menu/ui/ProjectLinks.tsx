@@ -5,7 +5,7 @@ import { useI18n } from '@/shared/lib/i18n';
 import { currentMobilePlatform } from '../model/platform';
 
 const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.parktrack.mobile';
-const IOS_WEB_URL = 'https://m.parktrack.live';
+const IOS_WEB_URL = 'https://m.parktrack.app';
 
 function openExternal(url: string) {
   window.open(url, '_blank', 'noopener,noreferrer');
@@ -15,8 +15,8 @@ export function ProjectLinks() {
   const { t } = useI18n();
   const [choiceOpen, setChoiceOpen] = useState(false);
   const links = [
-    ['https://parktrack.live/privacy', t('links.privacy'), ShieldCheck],
-    ['https://parktrack.live/data-erasure', t('links.erasure'), UserRoundX],
+    ['https://parktrack.app/privacy', t('links.privacy'), ShieldCheck],
+    ['https://parktrack.app/data-erasure', t('links.erasure'), UserRoundX],
     ['https://github.com/ParkTrack-Project', t('links.github'), Code],
   ] as const;
 

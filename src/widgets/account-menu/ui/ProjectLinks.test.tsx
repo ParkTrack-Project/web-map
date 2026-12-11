@@ -26,7 +26,7 @@ describe('ProjectLinks', () => {
   it('renders safe external project links', () => {
     renderLinks();
     const privacy = screen.getByRole('link', { name: /Политика конфиденциальности/ });
-    expect(privacy).toHaveAttribute('href', 'https://parktrack.live/privacy');
+    expect(privacy).toHaveAttribute('href', 'https://parktrack.app/privacy');
     expect(privacy).toHaveAttribute('target', '_blank');
     expect(privacy).toHaveAttribute('rel', 'noopener noreferrer');
   });
@@ -41,7 +41,7 @@ describe('ProjectLinks', () => {
 
   it.each([
     ['android', 'https://play.google.com/store/apps/details?id=com.parktrack.mobile'],
-    ['ios', 'https://m.parktrack.live'],
+    ['ios', 'https://m.parktrack.app'],
   ] as const)('opens the direct %s destination', async (platform, expectedUrl) => {
     vi.mocked(currentMobilePlatform).mockReturnValue(platform);
     renderLinks();

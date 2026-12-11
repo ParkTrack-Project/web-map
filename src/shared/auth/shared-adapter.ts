@@ -10,7 +10,7 @@
 //   4. 401 → status='unauthenticated' + axios interceptor эмитит CustomEvent
 //      'parktrack:unauthorized' → AuthListener (D-10) обработает redirect
 //
-// Pitfall 4: cookie Domain=.parktrack.live недоступна на localhost — guard ниже
+// Pitfall 4: cookie Domain=.parktrack.app недоступна на localhost — guard ниже
 // предупреждает в console чтобы dev'ы не путались с CORS errors.
 import { useQuery } from '@tanstack/react-query';
 import { apiClient } from '@/shared/api';
@@ -36,16 +36,16 @@ async function fetchAuthMeViaCookie(): Promise<User> {
 const sharedAdapter: AuthAdapter = {
   useAuth() {
     // Pitfall 4 — explicit dev-mode guard.
-    // Cookie .parktrack.live cannot be read on localhost; для local dev используй
-    // VITE_AUTH_MODE=mock. Real shared-mode работает только на parktrack.live subdomains.
+    // Cookie .parktrack.app cannot be read on localhost; для local dev используй
+    // VITE_AUTH_MODE=mock. Real shared-mode работает только на parktrack.app subdomains.
     if (
       typeof window !== 'undefined' &&
       window.location.hostname === 'localhost' &&
       env.VITE_AUTH_MODE === 'shared'
     ) {
       console.warn(
-        '[SharedAuthAdapter] localhost detected — cookie .parktrack.live cannot be read. ' +
-          'Use VITE_AUTH_MODE=mock for local dev. Real shared-mode works only on parktrack.live subdomains.',
+        '[SharedAuthAdapter] localhost detected — cookie .parktrack.app cannot be read. ' +
+          'Use VITE_AUTH_MODE=mock for local dev. Real shared-mode works only on parktrack.app subdomains.',
       );
     }
 

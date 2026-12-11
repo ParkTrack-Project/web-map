@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 declare const process: { env: Record<string, string | undefined> };
 
-const API_BASE = process.env.VITE_API_BASE_URL ?? 'https://api.parktrack.live';
+const API_BASE = process.env.VITE_API_BASE_URL ?? 'https://api.parktrack.app';
 const BBOX_SPB = '30.30,59.95,30.32,59.97';
 // Past timestamp for /occupancy (1 hour ago, ISO with Z suffix).
 const PAST_AT = new Date(Date.now() - 3600_000).toISOString();

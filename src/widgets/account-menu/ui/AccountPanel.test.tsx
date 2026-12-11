@@ -86,11 +86,11 @@ describe('account panel', () => {
   it('updates the name immediately and signs out', async () => {
     writeSession({
       accessToken: 'mock-access-token',
-      user: { id: '1', email: 'demo@parktrack.live', full_name: 'Old' },
+      user: { id: '1', email: 'demo@parktrack.app', full_name: 'Old' },
     });
     useSession.setState({
       status: 'authenticated',
-      user: { id: '1', email: 'demo@parktrack.live', full_name: 'Old' },
+      user: { id: '1', email: 'demo@parktrack.app', full_name: 'Old' },
     });
     const { unmount } = wrap(<ProfileForm onBack={vi.fn()} />);
     const name = screen.getByLabelText('Имя');

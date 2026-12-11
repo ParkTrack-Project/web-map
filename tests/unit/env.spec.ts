@@ -16,7 +16,7 @@ describe('EnvSchema (tests/unit/env.spec.ts)', () => {
 
   it('defaults VITE_API_BASE_URL', () => {
     const r = EnvSchema.parse({ VITE_YMAP_KEY: 'k' });
-    expect(r.VITE_API_BASE_URL).toBe('https://api.parktrack.live');
+    expect(r.VITE_API_BASE_URL).toBe('https://api.parktrack.app');
   });
 
   it('defaults VITE_API_MODE to mock', () => {
